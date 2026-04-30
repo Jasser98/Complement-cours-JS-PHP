@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    function verifierNote() {
+      var note = parseFloat(document.getElementById("note").value);
+      var resultat = (note >= 10) ? "Admis" : "Ajourné";
+      document.getElementById("resultat").value = resultat;
+    }
+  </script>
+</head>
+
+<body>
+  <p>Entrer la note :</p>
+  <input type="text" id="note">
+  <input type="button" value="Résultat" onclick="verifierNote()">
+  <br><br>
+  <input type="text" id="resultat" readonly>
+</body>
+</html>

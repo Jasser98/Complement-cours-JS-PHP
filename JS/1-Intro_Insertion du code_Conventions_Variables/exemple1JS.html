@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Exemple 1 JS</title>
+        <script>
+            function Carre(idForm)
+            {
+            var formulaire = document.getElementById(idForm);
+            formulaire.resultat.value =
+                formulaire.resultat.value * formulaire.resultat.value;
+            }
+        </script>
+    </head>
+
+    <body>
+        <form id="nomForm">
+            <p>Test de la fonction <b>carré</b> :</p>
+            <input type="text" name="resultat" size="25">
+            <input type="button" value="Carré" onclick="Carre('nomForm')">
+        </form>
+    </body>
+</html>

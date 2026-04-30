@@ -1,0 +1,23 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>EX3</title>
+</head>
+<body>
+<button id="btn1" onmouseover="colorer ('yellow', this) " onmouseleave="colorer ('red', this) " onclick="masquerBtn (true,
+false) ">BOUTON 1</button>
+<button id="btn2" onmouseover="colorer ('blue', this) " onmouseleave="colorer ('green', this) " onclick="masquerBtn (false, true) "
+hidden>BOUTON 2</button>
+
+<script>
+function colorer (couleur, bouton) {
+bouton. style.backgroundColor = couleur
+}
+function masquerBtn (boolBtn1, boolBtn2) {
+document.getElementById("btn1") .hidden = boolBtn1
+document.getElementById("btn2") .hidden = boolBtn2
+}
+</script>
+</body>
+</html>
+

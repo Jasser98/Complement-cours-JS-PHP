@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription Club Universitaire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- En-tête -->
+    <header>
+        <img src="logo.jpg" alt="Logo du club">
+        <h1>Club Universitaire Informatique</h1>
+        <p>Rejoignez-nous pour apprendre, créer et innover</p>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+        <section class="description">
+            <h2>À propos du club</h2>
+            <p>
+                Le club universitaire informatique est un espace dédié aux étudiants
+                passionnés par le développement web, la programmation et les nouvelles technologies.
+            </p>
+        </section>
+
+        <!-- Formulaire -->
+        <section class="form-section">
+            <h2>Formulaire d'inscription</h2>
+
+            <form action="#" method="post">
+
+                <!-- Texte -->
+                <label>Nom :</label>
+                <input type="text" name="nom" required>
+
+                <label>Prénom :</label>
+                <input type="text" name="prenom" required>
+
+                <!-- Email -->
+                <label>Email :</label>
+                <input type="email" name="email">
+
+                <!-- Password -->
+                <label>Mot de passe :</label>
+                <input type="password" name="password">
+
+                <!-- Date -->
+                <label>Date de naissance :</label>
+                <input type="date" name="date_naissance">
+
+                <!-- Radio -->
+                <label>Sexe :</label>
+                <div class="inline">
+                    <input type="radio" name="sexe" value="homme"> Homme
+                    <input type="radio" name="sexe" value="femme"> Femme
+                </div>
+
+                <!-- Checkbox -->
+                <label>Centres d’intérêt :</label>
+                <div class="inline">
+                    <input type="checkbox"> Web  
+                    <input type="checkbox"> Mobile  
+                    <input type="checkbox"> IA  
+                </div>
+
+                <!-- Select -->
+                <label>Niveau d'étude :</label>
+                <select>
+                    <option>Licence</option>
+                    <option>Master</option>
+                    <option>Ingénieur</option>
+                </select>
+
+                <!-- Textarea -->
+                <label>Motivation :</label>
+                <textarea rows="4"></textarea>
+
+                <!-- Boutons -->
+                <div class="buttons">
+                    <input type="submit" value="S'inscrire">
+                    <input type="reset" value="Annuler">
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p> 2025-2026 | Université TEK-UP | Club Informatique</p>
+    </footer>
+
+</body>
+</html>
